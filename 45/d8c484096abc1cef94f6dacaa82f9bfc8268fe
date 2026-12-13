@@ -1,0 +1,1157 @@
+.agents/skills/verify-sdk/programs/S21/live_handshake.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1,7-9,22,41
+clients/typescript/src/client/conversation-event-stream.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-3,10-17,163-185
+openhands-sdk/openhands/sdk/trajectory/capture.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-659
+tests/agent_server/test_vscode_service.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 550-559
+tests/agent_server/test_credential_binding.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 419-442
+  s_c1c5535fbd7317::t_accfb3960cd25d 418
+.agents/skills/verify-agent-server/references/feature-map/F18-settings-and-secrets.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 52-53,56-57,59,691,697-698,709-710,721,730,732,743,808-809,811,816,823-826,844-848,852-880,904-934,1088,1102-1103,1145-1149,1164-1171,1192-1198,1200-1206
+.agents/skills/verify-sdk/programs/S08/strict.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-104
+tests/cross/test_verify_agent_server_skill.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 23,119-123,125-134
+openhands-sdk/openhands/sdk/conversation/conversation_stats.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 62-76
+tests/sdk/llm/test_responses_stream_without_completed_http.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-176
+clients/typescript/README.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 116-141,181-185,384-386,391-413,575,590,604
+.agents/skills/verify-agent-server/references/feature-map/F21-agent-profiles.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 43,55,66,71,83-86,91-93,97-99,143-145,413-445,750-850,905-993,1244-1246,1269-1271,1273
+.agents/skills/verify-sdk/references/feature-map/S02-llm-core.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 28,31,40,48,117,173-182,221,312,316-319,321,344-355,406
+.agents/skills/verify-agent-server/references/feature-map/F02-auth-and-sessions.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 4-8,10-11,14-16,19,26,30,34,44,47-53,58-59,70-73,85-91,271-272,301-302,306-308,314-316,318-320,324-327,385-387,392-393,460,486,488-489,498-503,507-511,575-804,807-812
+openhands-tools/openhands/tools/child_conversation/impl.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 17,54,69-80,102,135
+openhands-sdk/openhands/sdk/trajectory/journal.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-757
+tests/agent_server/stress/budgets.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 117-136,146
+.agents/skills/verify-sdk/programs/S02/llm_calls.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 23,706-710,716,722-723,842-845,858
+clients/typescript/src/client/projects-client.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 2,19-20,40-54,113-118,206-207,217-223
+  s_c1c5535fbd7317::t_e049935643e70b 224-225
+tests/sdk/agent/test_acp_conformance.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 3,194-197
+openhands-agent-server/openhands/agent_server/docker_runtime/storage.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 82,84,89
+.agents/skills/verify-agent-server/references/feature-map/F05-run-pause-interrupt.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 45,58,76-78,141-142,168,493-495,501-505,513-530,688,691,695-696,700,744,754-755,783-827,856-859,885-888
+tests/sdk/context/view/test_view_append_event.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 50
+openhands-agent-server/openhands/agent_server/profiles_router.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 204,353,518
+openhands-sdk/openhands/sdk/event/base.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 116,128,131-133,135,137-153,165
+openhands-agent-server/openhands/agent_server/event_service.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 6-7,41-42,81,93,95,98,120-121,136,241-254,336-340,365-367,1256-1286,1581-1582,1627-1654,1656-1674,1676-1679,1681-1682,1689-1693,1695-1697,1837,1854,1880-1889,1891-1902,1908-1915,1940-1945,2145-2146,2176,2208,2458-2460,2526-2544,2546-2547,2621-2626,2682,2705-2706,2713,2715,2718-2719,2721-2803,2960-2963,2975-2980
+tests/workspace/test_agent_sandbox_workspace.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 167
+clients/typescript/src/clients.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 27,41-49,109-110,130,200
+tests/tools/delegate/test_delegation.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1,7,9
+.github/workflows/run-examples.yml
+  s_c1c5535fbd7317::t_3768b157f1dc65 71
+tests/agent_server/docker_runtime/test_retention.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 14,59,78-79,105,109,117,122,128,132,140,146,154,163,185-198
+tests/sdk/llm/test_llm_log_completions_integration.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 35,116,219
+openhands-agent-server/openhands/agent_server/project_board.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 42,99-102,150,194-197,422-433,435
+clients/typescript/src/client/marketplaces-client.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-89
+tests/integration/api_compliance/run_compliance.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 51,56,60
+tests/tools/grep/test_grep_executor.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 106-108,120-123,127,150-184,192,313,317
+tests/sdk/conversation/test_native_tool_outcome_ownership.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-245
+openhands-agent-server/openhands/agent_server/storage/reclaimer.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 43-44,47,90-91,93,97,101,121,128-129,131,162-165,170-171,174-175
+.agents/skills/verify-sdk/references/feature-map/S14-core-tools.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 22,32,34,75-86,158,181-204,283-290,321-329
+openhands-sdk/openhands/sdk/llm/llm_registry.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 120
+openhands-sdk/openhands/sdk/conversation/goal/runner.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 26,62-63
+tests/sdk/llm/test_reported_usage_cost_http.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 8,19,28,30-64,124-125,134,148,176-410,412,462-516
+.agents/skills/verify-sdk/references/feature-map/S05-events.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 16,68-79
+openhands-agent-server/openhands/agent_server/project_prompts.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 132,135-140,155-165,188-204
+  s_c1c5535fbd7317::t_c03b014653bdbb 205-206
+tests/sdk/context/prompts/test_project_registry.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 158,192-205
+tests/sdk/hooks/test_stop_hook_arun.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-181
+tests/sdk/conversation/local/test_status_transition_flows.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 27-28,71,73
+tests/cross/test_check_persisted_settings_compat.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 140,143
+tests/agent_server/test_auth.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-114
+tests/agent_server/test_init_router.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 38,952-1085
+.agents/skills/verify-sdk/programs/S01/loop.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 13-15,290-340
+  s_c1c5535fbd7317::t_d22f106f01fe34 341
+openhands-agent-server/openhands/agent_server/docker/Dockerfile
+  s_c1c5535fbd7317::t_3768b157f1dc65 41,101-106,314-315,318-320,404,543-545,547-557,572-575,578,586-611,699
+tests/sdk/agent/test_acp_tracing.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 116
+openhands-sdk/openhands/sdk/conversation/state.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 31,445,453-456,461-463,882-894
+openhands-sdk/openhands/sdk/llm/fallback_strategy.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 30,63-66,83,93-94,101,147,150-154,156,159,162-165,168-169
+openhands-agent-server/openhands/agent_server/settings_router.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 135-139,176,316
+tests/sdk/context/prompts/snapshots/other__secana-on__cli-off.txt
+  s_c1c5535fbd7317::t_3768b157f1dc65 57
+openhands-sdk/openhands/sdk/trajectory/README.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-192
+openhands-tools/openhands/tools/terminal/impl.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 119-121,446
+tests/agent_server/fixtures/trajectory/fork.ndjson
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-3
+tests/agent_server/test_server_context.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 33,158-166,194
+clients/typescript/src/client/init-client.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 2,12-13,38-39
+tests/sdk/conversation/test_native_tool_outcome.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-210
+clients/typescript/src/__tests__/remote-workspace-download.test.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 38-55
+openhands-tools/pyproject.toml
+  s_c1c5535fbd7317::t_3768b157f1dc65 3,10,14-15,17
+.github/workflows/release-binaries.yml
+  s_c1c5535fbd7317::t_3768b157f1dc65 374
+tests/sdk/launch/test_resolve.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1,14,17-18,28-29,74-98,131,136-209,220,222,224-226,228-243,248-283,286-290,532-583
+tests/sdk/persisted_settings_baselines/v6/agent_settings_acp.json
+  s_c1c5535fbd7317::t_3768b157f1dc65 3
+.agents/skills/verify-sdk/references/feature-map/S11-subagents-delegation.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 33,45,94,171,175,179
+.agents/skills/verify-sdk/programs/S02/subagent_rollup.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-98
+examples/02_remote_agent_server/18_convo_with_sail_sandboxed_server.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-119
+.agents/skills/verify-sdk/programs/S05/batch_errors.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-108
+tests/agent_server/test_parent_child_conversations.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 49,967-1003
+  s_c1c5535fbd7317::t_5c41faf1d6307f 1004-1005
+tests/sdk/context/prompts/snapshots/anthropic__secana-off__cli-on.txt
+  s_c1c5535fbd7317::t_3768b157f1dc65 57
+tests/sdk/conversation/test_condense.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 5,14-15,18-19,33-43,66-93,188,355-558
+  s_c1c5535fbd7317::t_b71d4ed9ed965a 559-560
+clients/typescript/src/client/llm-client.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 2,16-17,32-33
+.agents/skills/verify-agent-server/references/feature-map/F06-conversation-events.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 65,804-805,813,822-823,827-836
+clients/typescript/src/__tests__/api-clients.test.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 33,292-401,2715-2720,2745,2772,2794,3053-3054,3099-3108,3142,3161
+openhands-sdk/openhands/sdk/profiles/resolver.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 44,98,266,277-279,299
+tests/sdk/profiles/test_profile_refs.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 63-92,96-111
+  s_c1c5535fbd7317::t_97964342dee2a1 112-113
+openhands-sdk/openhands/sdk/context/prompts/sections/static.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 241
+clients/typescript/src/__tests__/integration/test-utils.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 7-8,11-23
+  s_c1c5535fbd7317::t_13fcd81a2bb3ed 24
+clients/typescript/src/client/acp-client.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 2,8-9,24-25
+clients/typescript/src/client/mcp-client.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 6,25-26,41-42
+.agents/skills/verify-sdk/references/feature-map/S06-context-condensers.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 18,25,32,34-35,106-112,177-187,218-226,294
+.github/workflows/pr-artifacts-comment.yml
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-107
+openhands-sdk/openhands/sdk/llm/utils/provider_usage.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-275
+openhands-sdk/openhands/sdk/workspace/remote/async_remote_workspace.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 63
+openhands-sdk/openhands/sdk/launch/preview.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 84
+tests/agent_server/test_event_router_websocket.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 188-190,216-218,253-255,293-295,322-324,351-353,392-394,435-437,465-467,509-511,558-560,592-594,619-621
+tests/sdk/mcp/test_mcp_client_subprocess_cleanup.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 13,59-60
+tests/tools/terminal/test_terminal_exit_code_top_level.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 29-30
+tests/agent_server/test_send_message_during_tool.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-158
+.github/workflows/tests-macos.yml
+  s_c1c5535fbd7317::t_3768b157f1dc65 38-41,43-48,69-71,75-77
+  s_c1c5535fbd7317::t_ba7fdde96997b4 78
+.agents/skills/verify-agent-server/references/feature-map/F23-llm-catalog-and-connections.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 19,32,490-492,501-505,759-778,835-839
+.agents/skills/verify-sdk/programs/S06/summary_only.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-94
+openhands-workspace/openhands/workspace/apptainer/workspace.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 11,18,21-23,26-28,34-52,83-87,106-110,112-113,235-248,255,305-321,323-331,360-363,383,397,432,434-439
+tests/sdk/context/prompts/snapshots/gemini__secana-off__cli-on.txt
+  s_c1c5535fbd7317::t_3768b157f1dc65 57
+tests/sdk/context/view/test_view_tool_loop_boundaries.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 18,21-22,37-39,43-44,46-47,49-50,68-70,74-77,81-82,99-101,105-108,111-112,131-133,137-140,142-143
+openhands-agent-server/openhands/agent_server/agent_profiles_router.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 187,189,241,315,337-341,352,356,443-447,464-469,472-482,484-495,497-498,582,597-598,611,616-618
+tests/sdk/llm/test_cleanup_profile.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 111,114-115,121
+.agents/skills/verify-agent-server/references/feature-map/F39-message-edits.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 79,81-87,93,97-99
+tests/agent_server/test_launch_parity.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 296-298,335-338,366
+examples/02_remote_agent_server/19_acp_agent_with_sail_sandbox.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-121
+tests/agent_server/storage/test_reclaimer.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 41,44
+tests/sdk/llm/test_model_list.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 246-253,291
+tests/agent_server/test_websocket_first_message_auth.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 12-13,38-40,56-58,71-73,90-92,109-111,123-125,137-154,161-163,179-181,197-199,211-213,224-228,242-246,259-261,274-276,293-295,327-329,370-372,403-405,461-465,498-500,541-543,572-576,599-751
+openhands-sdk/openhands/sdk/context/view/observation_disposition.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 4-5,18-22,27-28,30
+openhands-agent-server/openhands/agent_server/docker_runtime/routers.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 34,45,85-98,104-107,110,112-113,254-257,355-360,433-484,516
+tests/sdk/conversation/local/test_run_stops_on_step_error_status.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-55
+openhands-sdk/openhands/sdk/hooks/conversation_hooks.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 3,398-400,403,407-427
+openhands-sdk/openhands/sdk/tool/builtins/switch_llm.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 88-90
+openhands-agent-server/openhands/agent_server/persistence/models.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 28,152-173,243-250,451,453-454,459-460
+openhands-sdk/openhands/sdk/conversation/impl/local_conversation.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 6,9,12,22,34-38,54,154-159,176,289,341,424,427-429,431-434,449-454,457-458,526-536,570-575,650-652,688,721-725,738-745,757-759,997-1040,1124,1170,1173,1225-1229,2320,2573,2577-2579,2601-2661,2847-2874,2896-2907,2911,2918,2929,2987,2993-2994,2997-3006,3104-3105,3126-3134,3140,3148-3161,3179,3192,3204-3224,3324,3332-3333,3684-3685,3791,3795,3802-3806,3808,3810-3818,3820-3821,3886-3893,3947,4036,4063,4106-4107,4109-4132,4136,4244
+  s_c1c5535fbd7317::t_212390a64362e2 2440,2442
+.agents/skills/verify-sdk/references/feature-map/S03-llm-routing-profiles.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 29,31,42,84,186,207-216,331,340,344-347,349
+examples/01_standalone_sdk/37_llm_profile_store/profiles/fast.json
+  s_c1c5535fbd7317::t_3768b157f1dc65 19
+tests/tools/task/test_gateway_attribution.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-343
+tests/agent_server/docker_runtime/STORAGE_SCENARIO.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 40
+clients/typescript/src/events/bash-websocket-client.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 7-8,15-21,30-31,45-46,83-84,93-94,96,98,101,115,122,139-150
+  s_c1c5535fbd7317::t_6c73b26d426f6d 151-153
+tests/sdk/context/view/conftest.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 67,79-80
+tests/sdk/context/condenser/test_llm_summarizing_condenser.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1072-1123
+  s_c1c5535fbd7317::t_91ff2a7f4712a6 1124-1125
+openhands-sdk/openhands/sdk/workspace/remote/__init__.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 5,10-12
+.agents/skills/verify-agent-server/references/feature-map/F01-server-status.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 26,140-166,302-306
+.agents/skills/verify-agent-server/references/feature-map/F27-hooks-subagents-tools.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 55,865,874,876,882-894
+tests/agent_server/test_marketplaces_router.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-981
+tests/sdk/llm/auth/test_openai.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 45-55,68,70-71,189-192,194-195,207-209
+tests/workspace/test_docker_workspace.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 4,10,16,28-32,128-203,353-354,357,359-523,525-542,544-545,547-670,713,778-780
+.agents/skills/verify-agent-server/references/feature-map/F15-git.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 47,407-437
+tests/agent_server/test_conversation_service.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 4,16,18-19,27,30,38-39,67,82,398-521,1710-1952,4207-4213,4230-4236,4266-4525,4597-4599,4602-4603,4654,4670-4671,4674,4685,4705,4725,4736,4753,4790,4804,5330-5400,5402
+  s_c1c5535fbd7317::t_1c616fdb240450 5401
+tests/agent_server/trajectory_receiver.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-83
+tests/sdk/persisted_settings_baselines/v5/agent_settings_mcp_oauth.json
+  s_c1c5535fbd7317::t_3768b157f1dc65 3
+clients/typescript/src/client/shared-client.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 2,8-9,30-31
+tests/tools/terminal/test_shell_path_configuration.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 219-247
+clients/typescript/src/client/skills-client.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 2,19-20,35-36
+openhands-sdk/openhands/sdk/marketplace/catalog.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-506
+.agents/skills/verify-sdk/programs/S06/prompt_warnings.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-52
+tests/agent_server/test_project_prompts.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 70,81,93
+tests/agent_server/test_trajectory_fixtures.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-150
+openhands-agent-server/openhands/agent_server/plugins_service.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 26,265-270,370-372
+tests/agent_server/test_agent_profile_conv_start.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 702
+openhands-sdk/openhands/sdk/workspace/remote/remote_workspace_mixin.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 5,9-10,15,17-23,53-75,105-112,116,119-133
+  s_c1c5535fbd7317::t_197f56fbb1556f 134
+clients/typescript/src/__tests__/credential-provider.test.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-297
+clients/typescript/package.json
+  s_c1c5535fbd7317::t_3768b157f1dc65 3,50,95,102
+tests/sdk/context/view/test_view_manipulation_indices.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 9,51,64,84-86,101-102,107-108,132-133,138,152,168,172,178,233-234,253-254,269,274,291-293,308,331-332,341-364
+  s_c1c5535fbd7317::t_f8a50072f96fcd 365
+openhands-agent-server/openhands/agent_server/workspace_session.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-68
+tests/sdk/trajectory/test_capture.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-850
+openhands-sdk/openhands/sdk/llm/_response_stream.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 4-9,21-24,60-98,135-161,163-171,177-185
+openhands-sdk/openhands/sdk/context/view/properties/observation_uniqueness.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 9,16,21,23,26,28,35-40
+openhands-agent-server/openhands/agent_server/jwt_auth.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-190
+clients/typescript/src/models/conversation.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 75,190,243-251,254,261
+openhands-agent-server/openhands/agent_server/resolution_judge.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 21,33,45,49-50
+openhands-agent-server/openhands/agent_server/dependencies.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 17-22,26,42,56,144,148-166,170-172,176-178,181-185,187-188,190-191,263-292
+  s_c1c5535fbd7317::t_00ad7f71dd6b10 293-295
+tests/sdk/context/prompts/snapshots/anthropic__secana-on__cli-on__win32.txt
+  s_c1c5535fbd7317::t_3768b157f1dc65 57
+examples/01_standalone_sdk/56_structured_output.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 55
+clients/typescript/src/index.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 157-158,280-290,294,420-432
+openhands-agent-server/openhands/agent_server/openai/service.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 123,269
+tests/sdk/trajectory/support.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-279
+examples/01_standalone_sdk/51_agent_hooks/main.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 43
+clients/typescript/src/generated/agent-server-schema.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 2,61,213,361-369,422-427,504-512,1066-1068,1153-1179,1365-1414,1821-1826,1927-1932,2095-2106,2234,2237-2242,2300-2303,2392-2395,2738-2773,2853-2893,3206-3237,4249-4300,4322,4350,4598-4617,4975-4980,5196-5201,7020,7074,7511-7516,7558,7561-7566,7570,7661-7713,9168-9240,9348-9424,10692-10775,10882-10941,11160,11162,11164,11166,11168,11170,11172,11174,11176,11178,11180,11184,11186,11188,11190,11192,11194-11289,11629-11655,11756-11761,11795,11838-11843,12717-12764,13052-13146,13279-13449,13451,13453,13455,13459,13461,13463,13476,13631-13636,13668,13693-13761,14037,16792-16818,17064-17097,17221-17236,17278-17372,17955-18027,18029,18033-18035,18037,18039,18041-18042,18044,18046-18064,18494,18646,18811-18819,19458-19463,19626,19629-19634,20277-20296,20343-20348,20540-20545,21202-21207,21249,21252-21257,21261,21282-21315,22118-22148,22180-22210,22582-22703,22705-22707,22709,22711-22713,22715,22717-22719,22721,22723,22725,22727,22729,22731,22733,22735,22737,22739,22741,22745,22747,22749,22762,22975-23005,23068-23129,23187-23217,24395-24421,24624-24654,24780-24810,24933-24939,24963-24966,25071-25074,25184,26100-26103,26150-26153,26162-26189,26196-26197,26199,26203,26206-26207,26361-26392,26494-26497,27803-27834,29564-29826,29960-29966,29990-29993,30606-30611
+  s_c1c5535fbd7317::t_fa68af62bad3ac 30612
+tests/cross/test_validation_error_batch_resume.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-350
+openhands-agent-server/openhands/agent_server/project_service.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 14,59,62,72,95,97-99,113,255-258,289,300-308,310-314,341-343,355,562,574,576,581-585,644-653
+openhands-sdk/openhands/sdk/event/llm_convertible/observation.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-12,164-169,183-188,208-231
+  s_c1c5535fbd7317::t_b5843508992ebd 232
+.agents/skills/verify-sdk/programs/S04/views.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 11,19-20,23,240-245
+tests/tools/browser_use/test_browser_executor_e2e.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 172-177
+clients/typescript/src/client/tool-client.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 2,8-9,24-25
+tests/sdk/context/prompts/snapshots/project_worker__anthropic.txt
+  s_c1c5535fbd7317::t_3768b157f1dc65 62
+clients/typescript/src/client/conversation-client.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 2,41-42,81-82,143,188-202
+  s_c1c5535fbd7317::t_62bb7b996beb60 203
+openhands-agent-server/openhands/agent_server/code_server_proxy.cjs
+  s_c1c5535fbd7317::t_3768b157f1dc65 97-101
+tests/sdk/context/prompts/snapshots/project_coordinator__anthropic.txt
+  s_c1c5535fbd7317::t_3768b157f1dc65 34,50,52
+tests/sdk/persisted_settings_baselines/v8/persisted_settings.json
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-36
+tests/sdk/agent/test_parallel_executor_locking.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 4,9,11,156-180
+  s_c1c5535fbd7317::t_ad9c638696322e 181-182
+openhands-agent-server/openhands/agent_server/openai/router.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 12,59,63-67,73-77,131,192
+tests/sdk/llm/test_llm_telemetry.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 43-45,69,79,87,275-297,333,535,547-550,561,592,610-614,631,645,686,716,739,772,896,1017,1024
+tests/agent_server/test_code_server_live.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 4,19,59-79
+.agents/skills/verify-sdk/programs/S20/trajectory.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-260
+.agents/skills/verify-sdk/programs/S21/fake_acp.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 20-22,517-521,524-525
+.agents/skills/verify-agent-server/references/feature-map/F07-session-socket.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 187-190,193-195,198-200,219-220,227-232,254-257,756
+examples/02_remote_agent_server/04_convo_with_api_sandboxed_server.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 11,43,45-46,57
+openhands-agent-server/openhands/agent_server/auth.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-100
+openhands-sdk/openhands/sdk/workspace/remote/base.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 105,490-494
+  s_c1c5535fbd7317::t_8c121b8e3eef24 495
+openhands-sdk/openhands/sdk/workspace/__init__.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 4-10,17,21-22
+clients/typescript/src/models/acp-providers.json
+  s_c1c5535fbd7317::t_3768b157f1dc65 2-24
+tests/cross/test_remote_conversation_live_server.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 19,21,23,35,960-1172
+  s_c1c5535fbd7317::t_6b3d58049b2304 1173-1174
+.agents/skills/verify-sdk/references/feature-map/S04-local-conversation.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 5,23-24,36,46,57,60,171,179-180,183-193,202,283-293,379-399,477,482
+.agents/skills/verify-agent-server/references/feature-map/F16-workspace-serving-and-vscode.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 10-12,15,22,47,49,54,61,68-69,82,99-102,323-379,402-403,408-410,485-486,488-490,493,495-496,499,582-583,633-691,726-729,731,733
+openhands-agent-server/openhands/agent_server/marketplaces_service.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-477
+openhands-sdk/openhands/sdk/llm/utils/verified_models.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 12,14,91,93,104,162
+tests/agent_server/test_llm_router.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 171
+openhands-agent-server/openhands/agent_server/marketplaces_router.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-479
+openhands-sdk/openhands/sdk/settings/acp_providers.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 8,478-495,631-633,662-666
+  s_c1c5535fbd7317::t_3402acf3bb0f39 667
+openhands-tools/openhands/tools/grep/impl.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 7,70,72-75,125,130,132-135,174,222,252,258-273,275,284-285,290-292,297-306,316-325
+.agents/skills/verify-sdk/programs/S03/routing.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 12,400-456
+  s_c1c5535fbd7317::t_da9051162d8acb 457-458
+tests/sdk/llm/test_model_features.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 140-142,159-174,213-217,362-378,885-913
+  s_c1c5535fbd7317::t_dcb6a9e612ace4 914-915
+clients/typescript/src/client/runtime-transport.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 1,6,61-62
+openhands-sdk/openhands/sdk/launch/resolve.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 5,16-18,35,44-49,76-77,79-92,116,129-130,132,154,165,176,178-179,183,185,190-191,204,250-313,318-321
+tests/agent_server/test_openai_gateway_launch.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 58
+tests/sdk/conversation/test_interrupt.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 381
+tests/workspace/test_workspace_credential_provider.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-93
+tests/sdk/llm/test_llm_no_response_retry.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1,3,9-14,625-668
+  s_c1c5535fbd7317::t_abacc96f2e5b34 669-670
+tests/agent_server/test_dormant_surface.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-113
+.agents/skills/verify-sdk/references/feature-map/README.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 13,15,78-79,81,83,85,88,95-97
+tests/cross/test_llm_profile_store_cipher_binding.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-98
+tests/sdk/conversation/local/test_conversation_pause_functionality.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 12,23-34,454-711
+.github/workflows/server.yml
+  s_c1c5535fbd7317::t_3768b157f1dc65 656-657,660,662-670
+.agents/skills/verify-sdk/references/feature-map/S01-agent-loop.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 3,14-15,44,97-111,312,314
+tests/agent_server/test_profile_store_persistence_dir.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 28-48
+openhands-sdk/openhands/sdk/launch/errors.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 25,30-44,49-54,73
+tests/agent_server/test_profile_resume_secret_scope.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 14,113-162
+clients/typescript/src/client/cloud-client.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 23,222,224-225
+openhands-tools/openhands/tools/terminal/terminal/tmux_pane_pool.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 10,12,21,198-216
+clients/typescript/src/__tests__/secret-registry.oracle.test.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-1190
+openhands-agent-server/openhands/agent_server/title_executor.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-40
+tests/sdk/context/prompts/snapshots/gemini__secana-on__cli-off.txt
+  s_c1c5535fbd7317::t_3768b157f1dc65 57
+tests/sdk/conversation/test_secrets_manager.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 3,398-418
+  s_c1c5535fbd7317::t_679fa2f3a6a894 419-420
+.agents/skills/verify-agent-server/references/feature-map/F03-deferred-init.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 25-26,61-64,80-83,134-140,149-179,184,507-592,732-737
+tests/sdk/context/prompts/test_persona.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 40
+tests/agent_server/test_api_authentication.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 24,101-105
+  s_c1c5535fbd7317::t_ddde20d5293bf6 106-107
+openhands-agent-server/openhands/agent_server/sockets.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 8,12-16,36,69-75,113-116,121-122,126-131,133-134,138,189-198,488
+tests/sdk/conversation/remote/test_websocket_client.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 307-374
+clients/typescript/src/client/meta-profiles-client.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 2,14-15,38-39
+clients/typescript/src/client/http-client.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 6-7,9,184,189-193,197-208,245-246,358-359
+.agents/skills/verify-agent-server/references/feature-map/F08-confirmation-security-secrets.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 49,690-692,704-708,711-713
+clients/typescript/src/models/api.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 7-8,231-340
+  s_c1c5535fbd7317::t_758a2aef99d47c 341
+openhands-agent-server/openhands/agent_server/auth_router.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 8-10,23-24,26-33,35,162,165-170,173-178,180-187,190,193
+openhands-sdk/openhands/sdk/agent/agent.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 16-19,425-426,445-457,460,467-470,498,849,1529,1763
+openhands-sdk/openhands/sdk/conversation/base.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 326-327
+openhands-sdk/openhands/sdk/conversation/resolution.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 46,49,317-328,337-341,363-367,373-381,383,386
+openhands-sdk/openhands/sdk/llm/utils/telemetry.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 26-37,39-42,73-79,135-165,173,182,194-215,260-267,275,315,327-329,344-354,361-370,379-385,389,477-483,493-495,547-549,552-575,578-584,586-592,596,599-609,616-640,649,652,662-664,682-688,737-738,744-745,802-806
+.agents/skills/verify-sdk/programs/S04/control.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 10,138,154-197
+  s_c1c5535fbd7317::t_ba58d6fcb1df6b 198-199
+tests/sdk/context/prompts/snapshots/soul__default.txt
+  s_c1c5535fbd7317::t_3768b157f1dc65 57
+.github/workflows/version-bump-prs.yml
+  s_c1c5535fbd7317::t_3768b157f1dc65 295
+.github/workflows/prepare-release.yml
+  s_c1c5535fbd7317::t_3768b157f1dc65 197
+tests/agent_server/test_projects_router.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 13,45,654-697,1114-1172,1477,1485-1553,1659-1698,1928,1942
+tests/sdk/llm/test_llm_profile_store.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 844-903
+openhands-sdk/openhands/sdk/tool/builtins/classify_and_switch_llm.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 457
+tests/sdk/utils/test_pydantic_secrets.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 4,7,14-16,29-32,58,61-62,65,67,72,74,78,80,85,89,92,95,97,100,104,106-107,121-122,125-126,131,133,138-140,145-146,151-153,158-159,163,166,168,171,176,178,181,197,205,218,263,274,295,303,311,347,351-354,356,359-362,365,369,371,375,380-384,386-388,390-394,397,400,402,405-407,410,412,414,417,422,426
+tests/sdk/llm/test_log_completions_tracing_independence.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 2-4,60,142
+openhands-sdk/openhands/sdk/profiles/profile_refs.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 13-15,57-66,73-74,81-83,100
+openhands-agent-server/openhands/agent_server/models.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 6,128-131,265-268,418-426,430-433,708-727
+  s_c1c5535fbd7317::t_8541b5bf31daae 728-729
+clients/typescript/src/client/sub-agents-client.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 2,8-9,31-32
+clients/typescript/src/client/workspaces-client.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 6,11-12,49-50
+tests/sdk/agent/test_parallel_executor.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 145,163,192
+clients/typescript/src/__tests__/integration/test-config.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 64,68
+clients/typescript/src/models/conversation-lifecycle.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-113
+.agents/skills/verify-agent-server/references/feature-map/F22-meta-profiles.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 48,113,531-558
+openhands-agent-server/openhands/agent_server/conversation_service.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 7,12,22,26,60,88-89,106,126,131-136,138,363-371,461,645,650-652,668,674,690,692,699-701,703-710,712,714-715,717-721,723-738,740-751,908-910,1119,1121-1129,1131-1135,1238,1253-1257,1260-1271,1309-1333,1346,1348,1358,1361-1364,1366-1373,1376-1395,1404,1407-1408,1410-1420,1422-1433,1438,1440-1442,1447,1454-1458,1460-1461,1465-1468,1715-1727,2059-2060,2081-2106,2112-2141,2188,2264-2309,2311,2313-2314,2328-2332,2352-2358,2456-2459,2643,2646-2648,2688,2710-2716,2752,2758-2837,2901-2903,2907-2909,2934,2946,2988,3172-3179,3198-3206,3230-3231,3233-3253,3255,3270-3271,3288,3312,3317-3322,3332-3336,3340-3351
+  s_c1c5535fbd7317::t_ef69e8eceb690f 3352
+tests/sdk/context/test_memory.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 170,260
+tests/sdk/context/prompts/snapshots/openai__secana-on__cli-off.txt
+  s_c1c5535fbd7317::t_3768b157f1dc65 57
+openhands-agent-server/openhands/agent_server/README.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 15-47,63,75,89,139-224,245-248,339-340
+tests/sdk/conversation/local/test_conversation_send_message.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 2,25,28,522-532,539-545,572
+tests/tools/terminal/test_terminal_session.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 14,16,280-282,712-720,732,746,765,965,968,976-983,990,1007-1034,1243,1251,1274,1286,1291
+.agents/skills/verify-sdk/references/feature-map/S21-acp-agent.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 3,14,16,25,38,54,108,118-124,126,175,185-196,293,297-300,304,312,330,338
+clients/typescript/src/__tests__/conversation-lifecycle.test.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-228
+tests/agent_server/test_preload_modules.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 18,378-424,428,451
+tests/sdk/persisted_settings_baselines/v7/persisted_settings.json
+  s_c1c5535fbd7317::t_3768b157f1dc65 3,5
+tests/sdk/settings/test_acp_providers.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 22-32,51-70,293-298
+.agents/skills/verify-agent-server/references/feature-map/README.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 11,13,68-72,76-77,83,85,88-90,96-99,102,107
+tests/sdk/utils/test_cipher.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 3-4,32-73
+  s_c1c5535fbd7317::t_4521fe33f1822d 74-75
+openhands-sdk/pyproject.toml
+  s_c1c5535fbd7317::t_3768b157f1dc65 3,9,16-17,22,28,39,41
+examples/01_standalone_sdk/17_image_input.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 87-90
+tests/cross/test_secret_masking_id_field_guard.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 8,13,20,27-40
+  s_c1c5535fbd7317::t_bb36a57725e1c0 41-42
+tests/sdk/workspace/remote/test_credential_provider.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-227
+openhands-sdk/openhands/sdk/conversation/secret_registry.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 311-312,326-327,430-463
+  s_c1c5535fbd7317::t_b3bd03cc2178aa 464-465
+.github/workflows/pr-artifacts.yml
+  s_c1c5535fbd7317::t_3768b157f1dc65 4-8,10,14-17,22,27-33
+tests/sdk/context/view/properties/test_tool_call_matching.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 71,82,112,146,152,181,193,204,258,294,300,390,410,421,466,476-477,485-493
+tests/sdk/profiles/test_store_protocol_hoists.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 69-73,104,106-118
+clients/typescript/src/conversation/remote-conversation.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 125-126,219-220,470-471,575-576
+tests/sdk/persisted_settings_baselines/v5/persisted_settings.json
+  s_c1c5535fbd7317::t_3768b157f1dc65 3,5
+openhands-sdk/openhands/sdk/conversation/request.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 152-163,168-169,173-189,566-570,572-573
+tests/sdk/context/view/properties/test_observation_uniqueness.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 5-8,14-15,17-18,20-21,28-29,37-42
+tests/agent_server/conftest.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 2,9,21,217-279
+tests/agent_server/test_skills_service.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 879-900
+tests/sdk/context/prompts/snapshots/gemini__secana-on__cli-on.txt
+  s_c1c5535fbd7317::t_3768b157f1dc65 57
+.agents/skills/verify-agent-server/SKILL.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 135-136
+clients/typescript/src/__tests__/url-utils.test.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-28
+tests/sdk/marketplace/test_catalog.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-715
+.agents/skills/verify-agent-server/references/feature-map/F30-openai-gateway.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 13-14,28,47,68,201-254,788-817
+tests/sdk/launch/test_preview.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 33-52
+tests/sdk/tool/test_invoke_skill.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 339
+openhands-sdk/openhands/sdk/agent/parallel_executor.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 24-25,39-43,57-62,148,152-161,163-165,167-183,186-212,221,225,263,273-274,282,296
+tests/tools/task/test_task_manager.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 415-428,1157-1160,1463-1483
+  s_c1c5535fbd7317::t_e7eed08bc96359 1484
+clients/typescript/src/models/agent-profile.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 73-78,84,86-87,157,181
+tests/agent_server/test_openai_gateway_auth.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-63
+tests/sdk/llm/test_reported_usage_cost.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 93-132,190-226
+  s_c1c5535fbd7317::t_bcf70e46636e1d 227-228
+tests/sdk/conversation/local/test_send_message_during_step.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-275
+openhands-sdk/openhands/sdk/llm/utils/model_info.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 51
+examples/01_standalone_sdk/51_agent_hooks/README.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 31
+tests/sdk/conversation/local/test_pause_during_step.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-318
+AGENTS.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 122
+openhands-agent-server/openhands/agent_server/api.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 2,5,54-57,62,79,87-91,198-199,201,215-251,269-276,281,283,285-289,294,299-303,305,700,714,720,739,877-900
+  s_c1c5535fbd7317::t_24667f3102ab94 901
+openhands-agent-server/openhands/agent_server/launch.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 11,22,52,74-77,79,90-92,159-161,164-166,278
+openhands-agent-server/openhands/agent_server/trajectory_upload.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-389
+tests/agent_server/docker_runtime/test_proxy.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 7-11,285-333
+tests/sdk/settings/test_acp_install_catalog.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 130-135,138-139,142-143
+tests/sdk/io/test_filestore_cache.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 10,38,44-63
+tests/sdk/context/prompts/snapshots/anthropic__secana-on__cli-off.txt
+  s_c1c5535fbd7317::t_3768b157f1dc65 57
+clients/typescript/src/__tests__/integration/workspace.integration.test.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 274-275,298-299
+.agents/skills/verify-sdk/programs/S14/search.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 44-47,51-52
+tests/agent_server/fixtures/trajectory/capture.ndjson
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-19
+openhands-sdk/openhands/sdk/conversation/impl/remote_conversation.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 84-90,196-197,209-210,216-217,294-299,302,351-354,1315-1316
+tests/integration/utils/llm_judge.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 105
+openhands-tools/openhands/tools/terminal/terminal/tmux_terminal.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 12,228-230,467-485
+openhands-workspace/openhands/workspace/docker/workspace.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 4-5,11-15,20-22,28-173,232-240,251-254,256-257,315-324,387-400,402-403,409-418,442,444,508,510-513
+openhands-agent-server/openhands/agent_server/project_wake.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 26,50,158,186,215-217,237,285,334,357-386,395,400
+.agents/skills/verify-sdk/programs/S03/subscription.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 3-4,49,111-147
+  s_c1c5535fbd7317::t_54484370f99b3f 148
+tests/agent_server/test_trajectory_service.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-348
+openhands-sdk/openhands/sdk/context/view/properties/tool_call_matching.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 12,19,28,33-51,69-74,79-81,83
+clients/typescript/src/__tests__/agent-server-contract-types.test.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 275-279,281-305,307-315,326-335
+  s_c1c5535fbd7317::t_1e0eb3f755f1b8 336
+clients/typescript/src/client/settings-client.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 2,37-38,60-61
+openhands-sdk/openhands/sdk/workspace/workspace.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 7,35-36,45-46,53-54
+.agents/skills/verify-sdk/references/feature-map/S07-skills.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 33,132-143
+tests/agent_server/test_settings_fail_closed.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-332
+.github/agent-server-openapi-weak-schema-allowlist.json
+  s_c1c5535fbd7317::t_3768b157f1dc65 355-360
+tests/sdk/llm/test_llm_span_content.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 343
+clients/typescript/config/public-type-budget.json
+  s_c1c5535fbd7317::t_3768b157f1dc65 546-557
+openhands-sdk/openhands/sdk/utils/internal_credential.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-24
+.agents/skills/verify-sdk/programs/S19/agent_settings.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 447-455,457-458
+examples/02_remote_agent_server/05_vscode_with_docker_sandboxed_server.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 89,94
+tests/sdk/context/prompts/test_default_registry.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 473,480
+tests/sdk/conversation/test_get_unmatched_actions.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 187
+tests/sdk/context/prompts/test_prompt_snapshot.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 42
+tests/sdk/test_settings.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 210,213-221,351,396-430,539,990-1026
+  s_c1c5535fbd7317::t_13314e48ae96ba 1027-1028
+clients/typescript/src/conversation/conversation-manager.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 6,55-57,87,95,118-122,126,132,174,188,241,275,305,319
+tests/tools/terminal/test_process_priority.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 86-101
+.pre-commit-config.yaml
+  s_c1c5535fbd7317::t_3768b157f1dc65 41
+clients/typescript/src/conversation/secret-registry.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 104-108,180,182-184,187-190,194-195,201-204,214-219,221-225,228-237,239-241,243,265-271
+tests/sdk/context/prompts/snapshots/openai__secana-on__cli-on.txt
+  s_c1c5535fbd7317::t_3768b157f1dc65 57
+clients/typescript/src/__tests__/integration/websocket.integration.test.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 12,44-56,84-85,148-150,206-207,267-268,327-330,385-388,444-447,505-508
+openhands-agent-server/openhands/agent_server/bash_service.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 476-479
+.agents/skills/verify-sdk/programs/S02/fake_provider.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 38-42,243-244,343-344,439,441
+tests/fixtures/llm_data/data_generator.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 51
+tests/tools/task/test_task_confirmation_fail_closed.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-366
+.agents/skills/verify-sdk/programs/S07/disabled_plugin_skill.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-128
+.github/workflows/integration-runner.yml
+  s_c1c5535fbd7317::t_3768b157f1dc65 7-11,65-71,118-120,123,125,127,129,131,133,135,193-194,277-278,303,336,339,342,375-376,447-448,465,495,519,542-543,572-573,598,609
+tests/agent_server/docker_runtime/test_routes.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 3-4,6,20-24,34-35,39-43,46,48,52-54,366-512,1045-1144,1204-1266
+tests/tools/terminal/test_tmux_pane_pool.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 4,10,125-155,410,414-415
+tests/agent_server/test_marketplaces_catalog.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-313
+examples/01_standalone_sdk/57_prompt_hooks/main.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 29
+tests/sdk/conversation/test_event_store.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 3-5,656-680
+  s_c1c5535fbd7317::t_31059ae6ef4b13 681-682
+tests/agent_server/test_conversation_eviction.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 8,10-14,175-220
+  s_c1c5535fbd7317::t_fc0ef8c2706342 221-222
+clients/typescript/src/client/plugins-client.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 2,20-21,28-29,35-36,40-41,96-97
+.agents/skills/verify-agent-server/references/feature-map/F14-files.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 59,773-775,788-789,810-811
+examples/01_standalone_sdk/59_route_task_to_model.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 43
+tests/sdk/trajectory/test_export.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-45
+openhands-agent-server/openhands/agent_server/mcp_oauth_store.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 19,512
+examples/01_standalone_sdk/34_critic_example.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 74
+.agents/skills/verify-sdk/programs/S10/blocked_prompt.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 10-12,15,29-33,53-57,106-114
+openhands-agent-server/openhands/agent_server/project_turns.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 31,173-180,232,292-299
+openhands-tools/openhands/tools/project/impl.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 29,116
+tests/agent_server/test_marketplaces_composition.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-67
+.agents/skills/verify-sdk/programs/S08/catalog.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-180
+openhands-sdk/openhands/sdk/utils/files.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 51-57
+examples/01_standalone_sdk/49_switch_llm_tool.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 24
+openhands-agent-server/openhands/agent_server/marketplaces_composition.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-61
+openhands-sdk/openhands/sdk/conversation/types.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 29-33
+clients/typescript/src/client/canvas-extensions-client.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 2-3,17-18,31,33-36,41-42,49-50
+tests/agent_server/stress/test_task_dispatch_idle_heartbeat.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-200
+openhands-agent-server/openhands/agent_server/skills_service.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 27,501
+clients/typescript/src/client/agent-profiles-client.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 2,14-15,76-77
+openhands-sdk/openhands/sdk/profiles/agent_profile_store.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 289-292,313-331,338-340,377-381,431-433
+tests/agent_server/test_conversation_router.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 141-182,209,275,290,361-381,407,3699-3738,3759-3778
+tests/cross/test_conversation_lease_behavior.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 3,5-9,11-13,17,25,40-42,179-182,215-222,231-233,247,270-272,276-280,286-536
+openhands-sdk/openhands/sdk/llm/options/responses_options.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 19,29,56,70-73,91
+.agents/skills/verify-agent-server/references/feature-map/F32-webhooks-and-telemetry.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 13-18,23-25,27,33,46-49,69,71,104-109,114-122,307-384,484,489-490,492,504,508-510,758-797,822,824,828,830-832,861-877,879,891-902,966-971
+.agents/skills/verify-agent-server/references/feature-map/F13-bash.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 780,804,812-815,837-839
+tests/sdk/agent/test_message_during_streaming_arun.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 123,126,197
+openhands-agent-server/openhands/agent_server/session_key_hash.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-46
+openhands-sdk/openhands/sdk/trajectory/__init__.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1
+tests/sdk/conversation/test_turn_pickup.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-333
+tests/sdk/llm/test_subscription_mode.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1,110-117
+  s_c1c5535fbd7317::t_f06500485a2aaa 118-119
+.agents/skills/verify-sdk/references/feature-map/S18-workspace-backends.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 7,9,13,26,35,43,99,183-187,198-200,204,207
+tests/agent_server/test_code_server_proxy.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-148
+tests/agent_server/test_search_limit_validation.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 20,64,81
+tests/sdk/context/view/test_view_condensation_batch_atomicity.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 50-51,101-103,143-144,149-150,189
+openhands-sdk/openhands/sdk/llm/cleanup_profile.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 75
+tests/tools/task/test_sub_agent_trajectory.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-72
+tests/tools/child_conversation/test_start_child_conversation.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 9,98,126-127,142,151-153
+openhands-tools/openhands/tools/terminal/env.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 7,17-18
+openhands-sdk/openhands/sdk/workspace/remote/credentials.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-70
+tests/agent_server/test_trajectory_upload.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-596
+tests/agent_server/test_workspace_cookie_auth.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 8,24-29,31,42-48,65-72,148-158,175-177,341-343,345,391-577
+openhands-workspace/openhands/workspace/cloud/workspace.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 224,1014
+.agents/skills/verify-agent-server/references/feature-map/F36-projects.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 35,48,70-72,76,81,110-113,296-308,311-313,324,328-330,382-399,474-491,763,895-924,1002-1005
+tests/agent_server/test_config.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 18,315-334
+tests/agent_server/test_event_router.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 12,17-23,29-31,34,38,367,534-536,573-575,612-614,651-653,686-688,722-724,779-781,816-818,904,977,997-1092,1106
+openhands-sdk/openhands/sdk/settings/model.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 509,788-810,1140,1237-1252,1490,1508-1515,1520
+tests/agent_server/telemetry/test_telemetry_init_lifecycle.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 20,132,141-167
+tests/sdk/conversation/test_resolution.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 121,143,251-291
+tests/sdk/llm/test_llm.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1682
+openhands-sdk/openhands/sdk/llm/utils/model_features.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 231-236,280-285,303-306
+tests/sdk/persisted_settings_baselines/v6/persisted_settings.json
+  s_c1c5535fbd7317::t_3768b157f1dc65 3,5
+tests/sdk/llm/test_llm_session.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 210-215,269
+.agents/skills/verify-sdk/programs/S04/turn_pickup.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-197
+.github/workflows/run-eval.yml
+  s_c1c5535fbd7317::t_3768b157f1dc65 6-10,24-25,95,120
+openhands-agent-server/openhands/agent_server/init_router.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 30-31,34,48-52,64-67,94-96,121-138,144-145,158-170,230-243,263-273,277-280,286-287,366-385,488,517,519-531,533-540,542
+openhands-sdk/openhands/sdk/llm/decision.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 45-49,278,299,321-324,331-334
+tests/sdk/launch/test_field_ownership.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 112,165
+tests/agent_server/test_pause_during_tool.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-169
+.agents/skills/verify-sdk/references/feature-map/S19-settings.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 22-23,25,35,39,46-47,66,100-101,103,124,126,130-132,135-136,138-139,141-143,150,160,200-221,236-249
+.agents/skills/verify-sdk/programs/S14/terminal_heredoc.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-51
+openhands-sdk/openhands/sdk/context/condenser/llm_summarizing_condenser.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 20,297-300,359-368
+  s_c1c5535fbd7317::t_ab214dd9ce3263 369
+tests/agent_server/fixtures/trajectory/resumed.ndjson
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-11
+tests/agent_server/test_jwt_auth.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-507
+clients/typescript/src/client/hooks-client.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 6,12-13,28-29
+openhands-agent-server/openhands/agent_server/persistence/store.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 22,275-302,390-399,410-413,420,437-475,555-563,565,1182-1186,1192
+.agents/skills/verify-agent-server/scripts/control_agent_server.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 2735-2739,2742,2745-2746,2749,2793-2796,2832-2836,2885-2905,2913-2917,2920,4706-4711,4713,4731-4734,6158-6159,6164-6166,6169-6170,6190
+.agents/skills/verify-sdk/references/feature-map/S08-plugins-marketplace.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 3,32-34,43-44,308-365,398,408-409
+tests/agent_server/test_profiles_router.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 592-616
+clients/typescript/src/client/credentials.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-77
+openhands-sdk/openhands/sdk/hooks/executor.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 278
+openhands-sdk/openhands/sdk/trajectory/__main__.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-32
+.agents/skills/verify-sdk/programs/S20/gateway_attribution.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-146
+openhands-agent-server/openhands/agent_server/vscode_extensions/openhands-settings/package.json
+  s_c1c5535fbd7317::t_3768b157f1dc65 10-14
+tests/agent_server/canvas_extensions/test_canvas_extension_backend.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 942,1038,1129
+examples/01_standalone_sdk/57_prompt_hooks/README.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 27
+openhands-sdk/openhands/sdk/llm/options/chat_options.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 19,27-28,112
+tests/sdk/context/prompts/snapshots/soul__custom.txt
+  s_c1c5535fbd7317::t_3768b157f1dc65 57
+.agents/skills/verify-sdk/references/feature-map/S20-observability.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 3,5,34,36-39,48,50,192-211,221-252,277-279
+tests/sdk/context/prompts/snapshots/anthropic__secana-on__cli-on.txt
+  s_c1c5535fbd7317::t_3768b157f1dc65 57
+openhands-sdk/openhands/sdk/context/prompts/sections/project.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 131,155,157
+tests/sdk/llm/test_llm_fallback.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 19-20,33-34,72,488-632
+  s_c1c5535fbd7317::t_16303e5473cd10 633-634
+.agents/skills/verify-sdk/programs/S19/acp_catalog.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 19,43-50,54-62,71-74,77-97
+openhands-agent-server/openhands/agent_server/conversation_router.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 22-25,62-63,213-215,222,249-251,255,301-330,416-419,432-448,473-474,762
+openhands-tools/openhands/tools/task/manager.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 43,262-269,271,278,386,493,497-503,541-546,556-563,568,577,579-587
+tests/agent_server/test_project_board.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 53,644-693,951-985
+  s_c1c5535fbd7317::t_035c52071f2f95 986-987
+openhands-sdk/openhands/sdk/llm/llm.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 45,47,50,52,73-79,216,411,777-780,1123,1129,1141,1155,1175,1450-1452,1476-1479,1483-1484,1605-1609,1754-1759,1988,2054,2112,2185,2260,2267-2272,2275-2276,2286-2287,2307-2322,2325-2330,2332-2333,2389,2450,2465-2470,2473-2474,2484-2485,2504-2505,2507-2522,2527-2532,2534,2546-2551,2553-2554,2614,2786-2792,2796,2800,2808,2830-2837,2842,2849,2860,2868
+tests/agent_server/test_auto_title_span_metadata.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 22,85-91
+openhands-workspace/openhands/workspace/remote_api/workspace.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 26,105
+tests/integration/api_compliance/base.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 11,142
+tests/tools/terminal/test_terminal_env_sanitization.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 8,61-82
+.agents/skills/verify-sdk/programs/S19/profile_llm_routes.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-185
+openhands-sdk/openhands/sdk/llm/call_context.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 5-7,12,14-16,21-27,49-55,63,68-72,78,80,114,150-249
+openhands-agent-server/openhands/agent_server/experimental_features.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 122-132,140
+tests/sdk/event/test_events_to_messages.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 740-840
+openhands-sdk/openhands/sdk/event/tool_outcomes.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-82
+tests/integration/README.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 51-52,54-56,58,61,64
+.agents/skills/verify-agent-server/references/feature-map/F26-plugins.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 991-1017
+openhands-agent-server/openhands/agent_server/docker_runtime/registry.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 30,83,174-176,179-180,184-197,385-386
+openhands-tools/openhands/tools/task/definition.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 259-260
+tests/sdk/context/view/test_observation_disposition.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 8,34,38,65,93-184
+tests/sdk/conversation/remote/test_remote_conversation.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 757
+.agents/skills/verify-agent-server/references/feature-map/F31-persistence-and-limits.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 15,29,47,49,254,262,268,273-318,780-830,951-1005,1064-1068,1073-1085
+pyproject.toml
+  s_c1c5535fbd7317::t_3768b157f1dc65 35,41,48,51
+tests/agent_server/test_event_service.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 22-26,45,2205-2325,2594,2634-2635,2822-2824,3393-3428,4234,4240-4241,4352-4401
+  s_c1c5535fbd7317::t_daae446290529a 4402-4403
+openhands-agent-server/openhands/agent_server/projects_router.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 82,216-225,260-261,289-311,547-585,603-607,625,630-642,648,658
+.agents/skills/verify-agent-server/references/feature-map/F29-app-backend-bridge.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 6,44-45,88-89,965-1028
+clients/typescript/src/workspace/remote-workspace.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 9,25,43-45,55-56,67-68,84-88,203-204
+openhands-sdk/openhands/sdk/llm/auth/openai.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 135,138,774,783,787-788,790,822-825,946-947,950
+openhands-tools/openhands/tools/terminal/terminal/subprocess_terminal.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 26,33-34,167-169,512,522-526
+clients/typescript/AGENTS.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 358,364
+.github/workflows/typescript-client-integration-tests.yml
+  s_c1c5535fbd7317::t_3768b157f1dc65 14,106,146,157,254
+.agents/skills/verify-agent-server/references/feature-map/F09-model-switching-plugins.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 85-86,1380-1475
+.agents/skills/verify-sdk/references/feature-map/S10-hooks.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 25,75-84,95-103
+tests/sdk/context/view/test_view_batch_atomicity.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 50-53,109-110,154-156,196-197,207-208,255,285-287
+.agents/skills/verify-sdk/programs/S06/condense.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 28-29,56,558-596
+  s_c1c5535fbd7317::t_666bfe2f995144 597
+examples/01_standalone_sdk/22_anthropic_thinking.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 26
+tests/workspace/test_apptainer_workspace.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 4-5,31-34,46,125-464
+  s_c1c5535fbd7317::t_a38733a65e90dc 465-466
+tests/sdk/persisted_settings_baselines/v4/persisted_settings.json
+  s_c1c5535fbd7317::t_3768b157f1dc65 3,5
+tests/sdk/conversation/test_secret_registry_id_fields.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 131-132
+.agents/skills/verify-agent-server/references/feature-map/F10-fork-navigate-condense-ask.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 43,439-469
+tests/tools/conversation_mentions/test_conversation_mention_tools.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 12,191-194,296
+clients/typescript/src/client/url-utils.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-7
+openhands-agent-server/openhands/agent_server/server_context.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 18,34,60-62
+openhands-tools/openhands/tools/grep/definition.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 30-31,49,61,113
+clients/typescript/src/client/openhands-client.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 4,14,24,39-46,82,152,162-164,166-170,173,179,197,207-208,210-212,214,218-222
+openhands-sdk/openhands/sdk/profiles/agent_profile.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 115,207-219,242-255,344-354
+  s_c1c5535fbd7317::t_875445d7aa735e 355
+tests/tools/project/test_project_tools.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 10,119,136,696
+.agents/skills/verify-agent-server/references/feature-map/F20-llm-profiles.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 503-504,510,514-517,1055-1060
+tests/sdk/llm/test_completion_logging_aliases.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-2,17,22,32-36,39-40,43-50,53-73,76-78,81,83-86,89-116,208,211
+tests/sdk/llm/test_llm_fallback_sessions.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 56,69
+tests/tools/grep/test_grep_tool.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 172,183
+tests/agent_server/test_settings_router.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 262
+openhands-workspace/openhands/workspace/apptainer/README.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 101-102,109-131
+  s_c1c5535fbd7317::t_91ab6b0feb1ffd 132
+openhands-agent-server/pyproject.toml
+  s_c1c5535fbd7317::t_3768b157f1dc65 3,16-18,28
+openhands-sdk/openhands/sdk/conversation/event_store.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 362-363,372,396
+tests/sdk/profiles/test_agent_profile_store.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 421
+tests/sdk/persisted_settings_baselines/v11/agent_settings_openhands.json
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-13
+openhands-sdk/openhands/sdk/llm/_responses_transport.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-235
+clients/typescript/src/client/server-client.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 2,9-10,25-26
+.agents/skills/verify-sdk/programs/S13/secret_overlap.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-54
+examples/01_standalone_sdk/19_llm_routing.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 22-26,81
+tests/agent_server/canvas_extensions/test_canvas_extension_bridge_routes.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 5-6,14,16,83-142
+examples/02_remote_agent_server/09_acp_agent_with_remote_runtime.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 16,49,51-53,62
+tests/sdk/persisted_settings_baselines/v10/agent_settings_log_completions.json
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-13
+tests/sdk/context/prompts/snapshots/openai__secana-off__cli-on.txt
+  s_c1c5535fbd7317::t_3768b157f1dc65 57
+tests/sdk/profiles/test_agent_profile.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 972-1023
+tests/sdk/context/prompts/snapshots/other__secana-off__cli-on.txt
+  s_c1c5535fbd7317::t_3768b157f1dc65 57
+tests/sdk/workspace/remote/test_working_dir_path.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-26
+.agents/skills/verify-agent-server/references/feature-map/F04-conversation-lifecycle.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 12,44,48,50,89-90,110-112,502-540,591,601-603,625,1150-1162
+.agents/skills/verify-agent-server/references/feature-map/F41-marketplaces.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-639
+tests/cross/test_api_compliance_results.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-64
+.agents/skills/verify-sdk/programs/S11/task_fail_closed.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 6,22,100
+openhands-sdk/openhands/sdk/context/view/properties/batch_atomicity.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 63-73
+openhands-tools/openhands/tools/conversation_mentions/impl.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 23,45-51,102,104-105,180,182-183,223-224
+.agents/skills/verify-agent-server/references/feature-map/F34-typescript-client.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 409-415,432,434-435,1332,1648-1651,1653,1657-1658,1758-1760
+.agents/skills/verify-sdk/programs/S11/task_confirmation.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 16,127
+clients/typescript/endpoint-audit.config.json
+  s_c1c5535fbd7317::t_3768b157f1dc65 52
+tests/agent_server/test_vscode_router.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 21,236-258
+tests/sdk/agent/test_build_prompt_context.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 73,128
+tests/sdk/utils/test_internal_credential.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-27
+.agents/skills/verify-sdk/programs/S21/acp_conversation.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 18-19,26,426-427,442-445,448-509,579,581-589,592,849-885
+  s_c1c5535fbd7317::t_f20c56c1b184c4 886
+openhands-sdk/openhands/sdk/utils/cipher.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 17,113-114
+tests/sdk/conversation/test_conversation_stats.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 88-198
+tests/agent_server/test_webhook_subscriber.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 29,41-46,270,304,308,748,793-797,877,885-886,897,904,931,939,969,987,1274,1736-1794
+openhands-agent-server/openhands/agent_server/__main__.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 5,14,53,55-57,60-74,315-318,320,322-338
+openhands-sdk/openhands/sdk/conversation/turn_pickup.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-66
+tests/sdk/agent/test_acp_agent.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 8-10,17,97,5782-5783,5799,6501,6714-6716,6722,6725-6731,6734-6738,6806-6807,6815-6816,6819-6821,6873-6880,7257-7258,7272,7274,7278-7280,7282-7291,7296,7325-7326,7342,7346-7347,7350-7351,7367-7368,7371-7372,7374-7383,7662,7820,8056,8265-8266,9240,10561-10698
+.agents/skills/verify-sdk/programs/S19/profile_grouping.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-109
+tests/sdk/event/test_event_serialization.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 149,155,157,169-170,174-175,186,192-237
+  s_c1c5535fbd7317::t_534d91a39abc5a 238-239
+clients/typescript/src/__tests__/integration/conversation.integration.test.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 27,34-43,73,100,127,156,181,204,235,269,308,354,394,437,467,503,564
+tests/agent_server/test_experimental_features_router.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 178,208
+openhands-agent-server/openhands/agent_server/persistence/__init__.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 16,33,55,74
+openhands-sdk/openhands/sdk/agent/acp_agent.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 28,148,184-185,988-989,2036-2039,2111,2575-2576,3268,3309-3312,3321-3326,3472-3473,3517-3521,3523-3529,3984,4336,4512-4513,4519,5009,5011-5018,5025-5030,5034-5037,5047,5080-5109
+  s_c1c5535fbd7317::t_dc5feaa8c64672 5110
+openhands-agent-server/openhands/agent_server/telemetry/service.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 99-102,108-111,118-120
+clients/typescript/src/events/websocket-client.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 10,24-27,44-45
+openhands-sdk/openhands/sdk/subagent/registry.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 157-160,225,234
+openhands-sdk/openhands/sdk/tool/builtins/vision_inspect.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 100-102
+tests/sdk/agent/test_non_multimodal_image_input.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 147
+openhands-agent-server/openhands/agent_server/meta_profiles_router.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 100,103,106-111,126,129-133,138,190-194,205-209,211
+.agents/skills/verify-sdk/references/feature-map/S13-security-confirmation.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 181-187
+tests/cross/test_agent_server_build_metadata.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 317-329,351-352
+openhands-workspace/pyproject.toml
+  s_c1c5535fbd7317::t_3768b157f1dc65 3,11
+tests/cross/test_validation_loops.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 232-240,245-246,255-260
+tests/examples/test_examples.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 65-67
+tests/sdk/persisted_settings_baselines/v3/persisted_settings.json
+  s_c1c5535fbd7317::t_3768b157f1dc65 3,5
+tests/sdk/conversation/local/test_resume_damaged_event_file.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1,37-42,55-62,67-71
+openhands-agent-server/openhands/agent_server/event_router.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 25,144,206,231,243,254
+clients/typescript/src/client/profiles-client.ts
+  s_c1c5535fbd7317::t_3768b157f1dc65 2,16-17,42-43
+.agents/skills/verify-sdk/programs/S10/arun_stop_hook.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-112
+tests/sdk/conversation/test_ask_agent.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 506,658-659,662
+openhands-sdk/openhands/sdk/llm/llm_profile_store.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 5,22,104-105,108,134,151-154,156,179-204,272-273,278,283,347-348,354,366,371,413-414,418
+openhands-agent-server/openhands/agent_server/marketplaces_catalog.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 1-117
+tests/sdk/utils/test_files.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 2,11-35
+  s_c1c5535fbd7317::t_f91e849f32135a 36-37
+tests/sdk/context/prompts/snapshots/other__secana-on__cli-on.txt
+  s_c1c5535fbd7317::t_3768b157f1dc65 57
+openhands-agent-server/openhands/agent_server/config.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 26-27,259-300,500-501,506,587-598,663-670
+tests/agent_server/test_api.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 5,212-213,247-254,261-290,860-861
+openhands-agent-server/openhands/agent_server/canvas_extensions_bridge_router.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 18,38,41,57-59,69,74
+tests/agent_server/docker_runtime/test_storage_scenario.py
+  s_c1c5535fbd7317::t_3768b157f1dc65 300,313,315,326
+.agents/skills/verify-agent-server/references/feature-map/F33-sdk-remote-client.md
+  s_c1c5535fbd7317::t_3768b157f1dc65 26,292,297,299-301,320-322,2147-2148
+clients/typescript/package-lock.json
+  s_c1c5535fbd7317::t_27ccaca0ca0f72 3,9,18,25,108-144,175-177,481-483,488-490,556-578,580-582,601-603,619-621,637-639,655-657,673-675,691-693,709-711,727-729,745-747,763-765,781-783,799-801,817-819,834-853,855-857,873-875,891-893,898-929,970-972,990-992,997-1000,1013,1019-1021,1025-1028,1044-1046,1050-1051,1066-1068,1072-1073,1084-1086,1101-1103,1107-1109,1126-1128,1140-1142,1146-1149,1151,1164,1166-1187,1191-1193,1198-1200,1215-1217,1221,1246-1248,1253-1255,1265-1266,1285-1287,1295-1297,1301,1308-1310,1315,1317,1336-1338,1406-1408,1694-1696,1705,1911-1933,2089-2091,2246-2248,2612-2614,2618,2855-2857,2908-2910,2933-2949,3026-3028,3043-3058,3128-3130,3205-3213,3242-3244,3248-3251,3265-3279,3298-3300,3307-3308,3377-3379,3384,3388,3392,3410-3411,3413-3415,3499-3501
+tests/sdk/conversation/test_switch_model.py
+  s_c1c5535fbd7317::t_095bd27b0a3c7f 731,774-784,786-790,794-795
+uv.lock
+  s_c1c5535fbd7317::t_310713b70954a5 50,63-65,334,341,343,460,467,469,474,481,483,568,570,572,1204,1206,1208,1400,1418,1420,1809,1817,1819,2125,2127,2129,2786,2819-2822,2830,2834,2869-2870,2875-2877,2883,2888,2896,2920,2922,2925,2927,2933,2953,3150,3152,3154,3335,3342,3344,3630,3638,3640,3650,3655-3754,7053-7073,7088-7103,7173,7178-7240,7270,7292,7294,7437-7472,7568,7574,7576
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "45d8c484096abc1cef94f6dacaa82f9bfc8268fe",
+  "prompts": {},
+  "sessions": {
+    "s_c1c5535fbd7317": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6bf4868a-d6ab-4a1c-9965-3e40cb20b1e9",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "george larson <george.g.larson@gmail.com>"
+    }
+  }
+}
